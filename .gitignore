@@ -12,3 +12,10 @@ dist/
 # Editors
 .idea/
 .vscode/
+
+materials/
+.env
+.env.*
+__pycache__/
+*.pyc
+~$*

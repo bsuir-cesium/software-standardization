@@ -20,7 +20,7 @@ D.styles['Heading 1'].paragraph_format.space_after=Pt(12)
 D.styles['Heading 2'].font.size=Pt(13)
 D.core_properties.title='Лабораторная 2. Метрика Джилба для TypeScript'
 D.core_properties.subject='Метрики сложности потока управления'
-D.core_properties.author='Пузик Владислав; Хренков Даниил'
+D.core_properties.author='Хренков Даниил и соавтор'
 
 def p(text='',bold=False):
     par=D.add_paragraph();r=par.add_run(text);r.bold=bold;return par
@@ -63,7 +63,7 @@ q=p('ЛАБОРАТОРНАЯ РАБОТА № 2',True);q.alignment=WD_ALIGN_PAR
 q=p('Метрики сложности потока управления');q.alignment=WD_ALIGN_PARAGRAPH.CENTER;q.runs[0].font.size=Pt(16)
 p('Анализ программы на TypeScript по метрике Джилба').alignment=WD_ALIGN_PARAGRAPH.CENTER
 for _ in range(4):p()
-p('Выполнили: Пузик Владислав')
+p('Совместная работа')
 p('Хренков Даниил')
 p('Группа: 451001')
 for _ in range(5):p()
